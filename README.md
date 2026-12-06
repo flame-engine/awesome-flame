@@ -188,6 +188,9 @@
 
 - Egg Beat! - [Android](https://play.google.com/store/apps/details?id=com.luciosoft.eggbeat&hl=en), [iOS](https://apps.apple.com/app/id6833969842) - A physics-based rhythm arcade game where you balance a tray on your head to catch falling eggs, pack cartons, dodge bombs, and master themed worlds with unique hazards plus a Daily Doodle challenge. By [LucioSoft](https://github.com/adlucio87)
 
+<!--lint ignore double-link-->
+- Hühnerjagd - [Android](https://play.google.com/store/apps/details?id=cz.obrtlik.huhnerjagd) - A shooting gallery over a sleeping village: ninety seconds a round to shoot the chickens out of the night sky, and thirty-three hidden mechanics to find along the way. By [Obrtlik](https://obrtlik.cz)
+
 #### Board
 
 <!--lint ignore double-link-->
