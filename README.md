@@ -339,6 +339,7 @@ By Tommy Buonomo ([Frenchie Games](https://frenchiegames.app/#/))
 #### Strategy
 
 - Sporehold - [iOS](https://apps.apple.com/us/app/sporehold-turn-based-strategy/id6815795120) - A pixel-art turn-based tactics game where enemies react before your attacks land. Command mushroom warriors, outsmart enemy defenses, and reclaim a kingdom consumed by the Purple Plague. By [Oleksandr Nikolaiev](https://github.com/AANikolaev).
+- Night Colony: Survival Builder - [Android](https://play.google.com/store/apps/details?id=com.game.nightcolony), [iOS](https://apps.apple.com/app/id6817696553) - A survival colony builder: build your village by day and defend it from forest creatures at night with towers, soldiers and fires. By [Ufuk Sahin](https://github.com/ufukhawk).
 
 ## Contributing
 
