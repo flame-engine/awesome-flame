@@ -191,6 +191,9 @@
 <!--lint ignore double-link-->
 - Hühnerjagd - [Android](https://play.google.com/store/apps/details?id=cz.obrtlik.huhnerjagd) - A shooting gallery over a sleeping village: ninety seconds a round to shoot the chickens out of the night sky, and thirty-three hidden mechanics to find along the way. By [Obrtlik](https://obrtlik.cz)
 
+<!--lint ignore double-link-->
+- Dust Circuit - [Android](https://play.google.com/store/apps/details?id=br.com.designmaster.dustcircuit&referrer=utm_source%3Dawesome-flame), [iOS](https://apps.apple.com/app/id6819309203?ct=awesome-flame), [Web](https://dustcircuit.designmaster.com.br/?utm_source=awesome-flame&utm_medium=referral) - Isometric combat racing: eight armed cars, rockets, mines and power boxes across a campaign of themed circuits, plus Battle Royale, Knockout, Time Trial and online rooms with friends. By [Design Master](https://www.designmaster.com.br)
+
 #### Board
 
 <!--lint ignore double-link-->
