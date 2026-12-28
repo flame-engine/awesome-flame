@@ -251,6 +251,8 @@ By Tommy Buonomo ([Frenchie Games](https://frenchiegames.app/#/))
 <!--lint ignore double-link-->
 - Peel Frenzy - [Android](https://play.google.com/store/apps/details?id=com.illuminationdevelopment.peelfrenzy) - Peel a hundred fruits, each in one clean strip: trace the line, and a tension meter tears the peel if you yank. By [Illumination Development](https://illuminationdevelopment.com)
 
+- Critter Flick - [Android](https://play.google.com/store/apps/details?id=com.critterflick.game) - A cozy one-thumb flick-and-catch game: bounce a glowing orb off rocks and walls to catch 64 critters across 80 levels, with Gym bosses, a Daily Challenge and Nearby Battle for two phones without internet. Fully offline. By [NotifyHub Apps](https://linktr.ee/critterflick).
+
 #### Educational
 
 - [Sky Academy](https://www.dong.digital/skyacademy/) - [Android](https://play.google.com/store/apps/details?id=digital.dong.skyacademy), [iOS](https://apps.apple.com/us/app/sky-academy/id1571488252) - Learn to recognize all the constellations and brightest stars from a gold medal winner of the International Astronomy Olympiad. By [Dong Digital][3].
