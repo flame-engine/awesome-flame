@@ -252,6 +252,8 @@ By Tommy Buonomo ([Frenchie Games](https://frenchiegames.app/#/))
 - Peel Frenzy - [Android](https://play.google.com/store/apps/details?id=com.illuminationdevelopment.peelfrenzy) - Peel a hundred fruits, each in one clean strip: trace the line, and a tension meter tears the peel if you yank. By [Illumination Development](https://illuminationdevelopment.com)
 
 - Critter Flick - [Android](https://play.google.com/store/apps/details?id=com.critterflick.game) - A cozy one-thumb flick-and-catch game: bounce a glowing orb off rocks and walls to catch 64 critters across 80 levels, with Gym bosses, a Daily Challenge and Nearby Battle for two phones without internet. Fully offline. By [NotifyHub Apps](https://linktr.ee/critterflick).
+<!--lint ignore double-link-->
+- Slingshire: Catapult - [Android](https://play.google.com/store/apps/details?id=com.owlidea.slingshire), [iOS](https://apps.apple.com/app/id6832535285) - A physics-based castle siege game: pull back a catapult, choose from five kinds of ammo and bring down castles of wood, stone and ice. Where you hit decides how they fall. By [StagFunny](https://stagfunny.com).
 
 #### Educational
 
